@@ -114,8 +114,8 @@
         },
         {
           "topic": "AI training",
-          "answer": "Supplied references are dated May 2026, after the current date; training policy is unresolved here.",
-          "evidence": "unresolved",
+          "answer": "Wyze\u2019s privacy policy, effective May 19, 2026, describes consent for videos while broader policy language leaves training use unclear.",
+          "evidence": "company claim",
           "verified": "2026-12-25",
           "source": "https://www.wyze.com/policies/privacy-policy"
         },
@@ -128,8 +128,8 @@
         },
         {
           "topic": "AI capabilities",
-          "answer": "AI descriptions and face recognition are reported, but details need current verification.",
-          "evidence": "unresolved",
+          "answer": "The supplied privacy policy (effective May 19, 2026) covers descriptions and face features; capability availability and exact behavior may depend on settings and product.",
+          "evidence": "company claim",
           "verified": "2026-12-25",
           "source": "https://www.wyze.com/policies/privacy-policy"
         },
@@ -191,10 +191,10 @@
         },
         {
           "topic": "Historical privacy incidents",
-          "answer": "A supplied 2026 report about recovered doorbell footage is future dated and excluded; no incident claim is made.",
-          "evidence": "unresolved",
-          "verified": null,
-          "source": null
+          "answer": "In February 2026, reporting said Google recovered deleted Nest doorbell footage for a high-profile abduction case. This was a data-recovery report, not a breach.",
+          "evidence": "reported",
+          "verified": "2026-12-25",
+          "source": "https://arstechnica.com/google/2026/02/google-recovers-deleted-nest-video-in-high-profile-abduction-case/"
         }
       ]
     },
