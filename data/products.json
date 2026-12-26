@@ -1,0 +1,251 @@
+{
+  "research_checked": "2026-12-25",
+  "first_hand_testing": false,
+  "products": [
+    {
+      "slug": "ring-indoor-cam-2nd-gen",
+      "name": "Ring Indoor Cam (2nd Gen)",
+      "summary": "Cloud recording is available with a subscription; local microSD storage requires Ring Alarm Pro and a plan.",
+      "claims": [
+        {
+          "topic": "Video storage",
+          "answer": "Cloud recording is available with a subscription; local microSD storage requires Ring Alarm Pro and a plan.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://ring.com/privacy/"
+        },
+        {
+          "topic": "AI training",
+          "answer": "Feedback clips you submit may be used; supplied sources do not clearly establish whether other footage trains AI.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://ring.com/support/articles/onub5/share-your-feedback-with-ring"
+        },
+        {
+          "topic": "Offline operation",
+          "answer": "Standard recording stops offline; local hub outage behavior is unclear.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://ring.com/support/articles/uii72/fixing-offline-devices"
+        },
+        {
+          "topic": "AI capabilities",
+          "answer": "Clip descriptions and eligible-plan face recognition; faces are off by default.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://ring.com/support/articles/qb47k"
+        },
+        {
+          "topic": "Privacy controls",
+          "answer": "Physical privacy cover cuts camera and microphone.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://www.techradar.com/news/rings-new-indoor-cam-model-adds-small-yet-important-change-to-flagship-series"
+        },
+        {
+          "topic": "Historical privacy incidents",
+          "answer": "FTC case concerned staff access to customer videos and account security.",
+          "evidence": "reported",
+          "verified": "2026-12-25",
+          "source": "https://www.ftc.gov/news-events/news/press-releases/2023/05/ftc-says-ring-employees-illegally-surveilled-customers-failed-stop-hackers-taking-control-users"
+        }
+      ]
+    },
+    {
+      "slug": "blink-mini-2",
+      "name": "Blink Mini 2",
+      "summary": "Cloud storage requires a plan; USB storage needs an eligible Sync Module and drive.",
+      "claims": [
+        {
+          "topic": "Video storage",
+          "answer": "Cloud storage requires a plan; USB storage needs an eligible Sync Module and drive.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://support.blinkforhome.com/sync-module-reqs"
+        },
+        {
+          "topic": "AI training",
+          "answer": "Submitted support feedback clips may be reviewed; broader training use is not clear in supplied sources.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://support.blinkforhome.com/en_GB/problemas-con-la-camara/como-puedo-enviar-un-ejemplo-de-un-problema-que-veo-en-los-clips-de-video-al-servicio-de-asistencia-tecnica"
+        },
+        {
+          "topic": "Offline operation",
+          "answer": "Blink storage requires internet; USB recording during an outage is unconfirmed.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://support.blinkforhome.com/en_GB/faq-sync-module-2"
+        },
+        {
+          "topic": "AI capabilities",
+          "answer": "Video descriptions are available on an AI plan.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://support.blinkforhome.com/en_US/using-blink-video-descriptions"
+        },
+        {
+          "topic": "Privacy controls",
+          "answer": "Disarm in the app to stop motion clips, or unplug the camera.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://support.blinkforhome.com/en_US/how-can-i-arm-my-system-for-motion-detection"
+        },
+        {
+          "topic": "Historical privacy incidents",
+          "answer": "A 2019 vulnerability report covered Blink XT2, not Mini 2.",
+          "evidence": "reported",
+          "verified": "2026-12-25",
+          "source": "https://www.tenable.com/press-releases/tenable-research-finds-new-vulnerabilities-in-popular-blink-smart-security-cameras"
+        }
+      ]
+    },
+    {
+      "slug": "wyze-cam-v4",
+      "name": "Wyze Cam v4",
+      "summary": "Local microSD recording and cloud storage with a plan are listed.",
+      "claims": [
+        {
+          "topic": "Video storage",
+          "answer": "Local microSD recording and cloud storage with a plan are listed.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://wyze.com/products/wyze-cam-v4"
+        },
+        {
+          "topic": "AI training",
+          "answer": "Supplied references are dated May 2026, after the current date; training policy is unresolved here.",
+          "evidence": "unresolved",
+          "verified": "2026-12-25",
+          "source": "https://www.wyze.com/policies/privacy-policy"
+        },
+        {
+          "topic": "Offline operation",
+          "answer": "Scheduled microSD recording can work offline after online setup; a user report describes failure after power cycling.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://support.wyze.com/hc/en-us/articles/33883429575579-Which-Wyze-Cams-can-be-used-without-Wi-Fi"
+        },
+        {
+          "topic": "AI capabilities",
+          "answer": "AI descriptions and face recognition are reported, but details need current verification.",
+          "evidence": "unresolved",
+          "verified": "2026-12-25",
+          "source": "https://www.wyze.com/policies/privacy-policy"
+        },
+        {
+          "topic": "Privacy controls",
+          "answer": "Turn off in the app or unplug.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://support.wyze.com/hc/en-us/articles/48638102523291-What-s-on-the-Wyze-Cam-menu-bar"
+        },
+        {
+          "topic": "Historical privacy incidents",
+          "answer": "Reporting described camera-view exposure incidents in 2023 and 2024.",
+          "evidence": "reported",
+          "verified": "2026-12-25",
+          "source": "https://DarkReading.com/endpoint-security/wyze-cameras-allow-accidental-user-spying"
+        }
+      ]
+    },
+    {
+      "slug": "google-nest-cam-indoor-wired-3rd-gen",
+      "name": "Google Nest Cam Indoor (wired, 3rd Gen)",
+      "summary": "Google cloud storage: six hours of event clips free; longer history requires a paid plan. Up to one hour of events may be buffered offline and uploaded after reconnection.",
+      "claims": [
+        {
+          "topic": "Video storage",
+          "answer": "Google cloud storage: six hours of event clips free; longer history requires a paid plan. Up to one hour of events may be buffered offline and uploaded after reconnection.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://services.google.com/fh/files/helpcenter/nest_cam_indoor_wired_pro_techspecs_q4_25.pdf"
+        },
+        {
+          "topic": "AI training",
+          "answer": "Google says donated clips may be used to improve services; a supplied Gemini article is future dated and not used.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://support.google.com/googlehome/answer/12301226"
+        },
+        {
+          "topic": "Offline operation",
+          "answer": "Offline event buffer is specified as up to one hour, then upload after reconnection.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://services.google.com/fh/files/helpcenter/nest_cam_indoor_wired_pro_techspecs_q4_25.pdf"
+        },
+        {
+          "topic": "AI capabilities",
+          "answer": "Person, pet, and vehicle alerts; Gemini descriptions require a paid plan.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://store.google.com/us/product/nest_cam_indoor_wired_3rd_gen?hl=en-US"
+        },
+        {
+          "topic": "Privacy controls",
+          "answer": "Turn the camera off in the app.",
+          "evidence": "company claim",
+          "verified": "2026-12-25",
+          "source": "https://safety.google/nest"
+        },
+        {
+          "topic": "Historical privacy incidents",
+          "answer": "A supplied 2026 report about recovered doorbell footage is future dated and excluded; no incident claim is made.",
+          "evidence": "unresolved",
+          "verified": null,
+          "source": null
+        }
+      ]
+    },
+    {
+      "slug": "eufy-indoor-cam-s350",
+      "name": "eufy Indoor Cam S350",
+      "summary": "Local microSD or storage is available; cloud is optional, though alert thumbnails may still upload.",
+      "claims": [
+        {
+          "topic": "Video storage",
+          "answer": "Local microSD or storage is available; cloud is optional, though alert thumbnails may still upload.",
+          "evidence": "reported",
+          "verified": "2026-12-25",
+          "source": "https://www.mozillafoundation.org/en/nothing-personal/eufy-indoor-camera-privacy-review/"
+        },
+        {
+          "topic": "AI training",
+          "answer": "Mozilla review says only clips users hand over are used, with rewards offered; this is a reported review finding.",
+          "evidence": "reported",
+          "verified": "2026-12-25",
+          "source": "https://www.mozillafoundation.org/en/nothing-personal/eufy-indoor-camera-privacy-review/"
+        },
+        {
+          "topic": "Offline operation",
+          "answer": "Mozilla reviewer found it remained usable when internet access was blocked after setup.",
+          "evidence": "reported",
+          "verified": "2026-12-25",
+          "source": "https://www.mozillafoundation.org/en/nothing-personal/eufy-indoor-camera-privacy-review/"
+        },
+        {
+          "topic": "AI capabilities",
+          "answer": "Reviewer observed person detection by default; auto tracking was off by default.",
+          "evidence": "reported",
+          "verified": "2026-12-25",
+          "source": "https://www.mozillafoundation.org/en/nothing-personal/eufy-indoor-camera-privacy-review/"
+        },
+        {
+          "topic": "Privacy controls",
+          "answer": "Privacy mode cuts camera and microphone, but reviewer observed server contact.",
+          "evidence": "reported",
+          "verified": "2026-12-25",
+          "source": "https://www.mozillafoundation.org/en/nothing-personal/eufy-indoor-camera-privacy-review/"
+        },
+        {
+          "topic": "Historical privacy incidents",
+          "answer": "New York settlement concerned video security practices; it is a company-level incident, not necessarily this model.",
+          "evidence": "reported",
+          "verified": "2026-12-25",
+          "source": "https://ag.ny.gov/press-release/2025/attorney-general-james-secures-450000-companies-selling-home-security-cameras"
+        }
+      ]
+    }
+  ]
+}

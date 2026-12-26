@@ -1,0 +1,1 @@
+fetch('/data/products.json').then(r=>r.json()).then(d=>{document.querySelector('#products').innerHTML=d.products.map(p=>`<article class="card"><h2><a href="/products/${p.slug}.html">${p.name}</a></h2><p>${p.summary}</p><a href="/products/${p.slug}.html">Read source notes →</a></article>`).join('')})
